@@ -2,7 +2,7 @@
 
 **A members' portal for a university student ministry: events, programmes, prayer, giving and leadership, in one place.**
 
-Designed and developed by **Lumora Technologies** for BUSE Public Campus Ministries (a Seventh-day Adventist student fellowship at Bindura University of Science Education, Zimbabwe).
+Designed and developed by **Polite Ropafadzo Sango** for BUSE Public Campus Ministries (a Seventh-day Adventist student fellowship at Bindura University of Science Education, Zimbabwe).
 
 🔗 **Live site:** [buse-pcm.netlify.app](https://buse-pcm.netlify.app) (members sign in; new accounts are approved by the association)
 
@@ -68,4 +68,4 @@ Designed and developed by **Lumora Technologies** for BUSE Public Campus Ministr
 
 ---
 
-© 2026 Lumora Technologies. Screenshots and this description may be viewed for portfolio purposes; the portal's source code is not included.
+© 2026 Polite Ropafadzo Sango. All rights reserved. Screenshots and this description may be viewed for portfolio purposes only; they may not be copied or reused. The portal's source code is private and not included.
